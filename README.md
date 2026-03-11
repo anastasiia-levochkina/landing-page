@@ -1,37 +1,71 @@
-Project description
+# Nothing Landing Page
 
-This project is a responsive landing page for the Nothing brand.
-The page presents recommended products, product categories, company information, and a contact form.
-It is built according to the provided design and includes interactive elements such as navigation, menu toggle, and hover effects.
+## 📌 Project Overview
 
-Technologies used
+This project is a responsive landing page for the **Nothing brand**.
+The page showcases recommended products, product categories, company information, and a contact form.
 
-HTML5
-SCSS (Sass)
-JavaScript (ES6)
-Parcel bundler
-Preview
+The layout is built according to the provided design mockup and includes interactive UI elements such as navigation menu toggle, hover effects, and smooth user interactions. The project demonstrates responsive layout techniques and modern frontend styling.
 
-Live preview:
-https://anastasiia-levochkina.github.io/layout_landing-page/
+---
 
-Design reference
+## 🚀 Live Demo
 
-Design mockup:
-https://www.figma.com/file/DtkQmQ797hk0nI4KfMi2Uq/BOSE-New-Version?type=design&node-id=6802-139&t=L7eKz5YKLN0m5WxR-0
+[Live Preview](https://anastasiia-levochkina.github.io/landing-page/)
 
-How to run the project locally
+---
 
-Clone the repository
-git clone https://github.com/anastasiia-levochkina/layout_landing-page.git
+## 🎨 Design Reference
 
-Open the project folder
-cd layout_landing-page
+[Figma Design Mockup](https://www.figma.com/file/DtkQmQ797hk0nI4KfMi2Uq/BOSE-New-Version?type=design&node-id=6802-139&t=L7eKz5YKLN0m5WxR-0)
 
-Install dependencies
+---
+
+## 🛠 Technologies Used
+
+* HTML5
+* SCSS (Sass)
+* JavaScript (ES6)
+* Parcel bundler
+* Git & GitHub
+
+---
+
+## ✨ Features
+
+* Responsive layout for different screen sizes
+* Interactive navigation menu
+* Product sections and categories
+* Contact form
+* Hover effects and UI interactions
+* Clean and structured SCSS architecture
+
+---
+
+## ▶️ How to Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/anastasiia-levochkina/landing-page.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd landing-page
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
 
-Run the project
+Run the development server:
+
+```bash
 npm start
+```
 
-The project will run on a local development server.
+The project will start on a local development server.
